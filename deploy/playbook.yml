@@ -1,0 +1,21 @@
+- hosts: cluster
+  become: yes
+  become_method: sudo
+  become_user: root
+
+  vars:
+    ansible_become_password: "{{ lookup('env','BECOME_PASS') }}"
+
+  tasks:
+
+    - name: Log in to GHCR
+      shell: echo "{{ lookup('env','GHCR_TOKEN') }}" | docker login ghcr.io -u "{{ lookup('env','GHCR_USERNAME') }}" --password-stdin
+
+    - name: Pull latest image
+      shell: docker pull ghcr.io/sunatilla1/carparts_api:latest
+
+    - name: Stop old container
+      shell: docker compose -f docker-compose.yml down
+
+    - name: Start new container
+      shell: docker compose -f docker-compose.yml up -d

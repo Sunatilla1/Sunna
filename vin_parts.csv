@@ -1,0 +1,63 @@
+vin,brand,model,year,engine,category,sub_category,part_number,part_name,oem,price,stock
+WP0AF2A99KS165242,Porsche,911 991.2,2019,3.0T H6,engine,lubrication,9A110722403,Oil Filter,true,800,3
+WP0AF2A99KS165242,Porsche,911 991.2,2019,3.0T H6,engine,intake,9A112675301,Air Intake Hose,true,1500,2
+WP0AF2A99KS165242,Porsche,911 991.2,2019,3.0T H6,engine,fuel_system,9A190808201,High Pressure Fuel Pump,true,3000,1
+WP0AF2A99KS165242,Porsche,911 991.2,2019,3.0T H6,engine,sensors,9A190601301,Oil Pressure Sensor,true,2000,1
+WP0AF2A99KS165242,Porsche,911 991.2,2019,3.0T H6,cooling,radiator,9A112106201,Radiator,true,120,2
+WP0AF2A99KS165242,Porsche,911 991.2,2019,3.0T H6,cooling,thermostat,9A111506201,Thermostat,true,9000,1
+WP0AF2A99KS165242,Porsche,911 991.2,2019,3.0T H6,cooling,hoses,9A112107401,Coolant Hose,true,4000,4
+WP0AF2A99KS165242,Porsche,911 991.2,2019,3.0T H6,brakes_front,pads,99135194801,Front Brake Pads,true,8999,4
+WP0AF2A99KS165242,Porsche,911 991.2,2019,3.0T H6,brakes_front,discs,99135140501,Front Brake Disc,true,6789,44
+WP0AF2A99KS165242,Porsche,911 991.2,2019,3.0T H6,brakes_rear,pads,99135293901,Rear Brake Pads,true,5455,4
+WP0AF2A99KS165242,Porsche,911 991.2,2019,3.0T H6,brakes_rear,discs,99135240501,Rear Brake Disc,true,6789,4
+WP0AF2A99KS165242,Porsche,911 991.2,2019,3.0T H6,suspension_front,control_arm,99134105303,Front Control Arm,true,4567,4
+WP0AF2A99KS165242,Porsche,911 991.2,2019,3.0T H6,suspension_front,shock_absorber,99134304134,Front Shock Absorber,true,7888,4
+WP0AF2A99KS165242,Porsche,911 991.2,2019,3.0T H6,suspension_rear,shock_absorber,99133305120,Rear Shock Absorber,true,6800,44
+WP0AF2A99KS165242,Porsche,911 991.2,2019,3.0T H6,suspension_rear,hub,99133106501,Rear Wheel Hub,true,88777,4
+WP0AF2A99KS165242,Porsche,911 991.2,2019,3.0T H6,filters,air,99111013031,Air Filter,true,8999,4
+WP0AF2A99KS165242,Porsche,911 991.2,2019,3.0T H6,filters,cabin,99157221900,Cabin Filter,true,78788,4
+WP0AF2A99KS165242,Porsche,911 991.2,2019,3.0T H6,ignition,spark_plug,99917020790,Spark Plug,true,667,44
+4T1B11HK3KU123456,Toyota,Camry XV70,2019,2.5L A25A-FKS,engine,lubrication,04152-YZZA6,Oil Filter,true,788898,4
+4T1B11HK3KU123456,Toyota,Camry XV70,2019,2.5L A25A-FKS,engine,intake,17801-0H050,Air Filter,true,78787,5
+4T1B11HK3KU123456,Toyota,Camry XV70,2019,2.5L A25A-FKS,engine,fuel_system,23220-0T020,Fuel Pump,true,77866,5
+4T1B11HK3KU123456,Toyota,Camry XV70,2019,2.5L A25A-FKS,engine,fuel_system,23209-0T020,Fuel Injector,true,7876,55
+4T1B11HK3KU123456,Toyota,Camry XV70,2019,2.5L A25A-FKS,engine,sensors,89467-0E040,Oxygen Sensor,true,5565,5
+4T1B11HK3KU123456,Toyota,Camry XV70,2019,2.5L A25A-FKS,engine,sensors,90919-05079,Crankshaft Position Sensor,true,5569,5
+4T1B11HK3KU123456,Toyota,Camry XV70,2019,2.5L A25A-FKS,cooling,radiator,16400-0T260,Radiator,true,221,5
+4T1B11HK3KU123456,Toyota,Camry XV70,2019,2.5L A25A-FKS,cooling,thermostat,90916-03100,Thermostat,true,5562,5
+4T1B11HK3KU123456,Toyota,Camry XV70,2019,2.5L A25A-FKS,cooling,hoses,16572-0T020,Upper Radiator Hose,true,89,5
+4T1B11HK3KU123456,Toyota,Camry XV70,2019,2.5L A25A-FKS,cooling,hoses,16571-0T020,Lower Radiator Hose,true,555,55
+4T1B11HK3KU123456,Toyota,Camry XV70,2019,2.5L A25A-FKS,brakes_front,pads,04465-33690,Front Brake Pads,true,636,5
+4T1B11HK3KU123456,Toyota,Camry XV70,2019,2.5L A25A-FKS,brakes_front,discs,43512-06400,Front Brake Disc,true,15,5
+4T1B11HK3KU123456,Toyota,Camry XV70,2019,2.5L A25A-FKS,brakes_rear,pads,04466-33220,Rear Brake Pads,true,5,5
+4T1B11HK3KU123456,Toyota,Camry XV70,2019,2.5L A25A-FKS,brakes_rear,discs,42431-06290,Rear Brake Disc,true,225,5
+4T1B11HK3KU123456,Toyota,Camry XV70,2019,2.5L A25A-FKS,suspension_front,control_arm,48068-06430,Front Lower Arm RH,true,5512,5
+4T1B11HK3KU123456,Toyota,Camry XV70,2019,2.5L A25A-FKS,suspension_front,control_arm,48069-06430,Front Lower Arm LH,true,5462,55
+4T1B11HK3KU123456,Toyota,Camry XV70,2019,2.5L A25A-FKS,suspension_front,shock_absorber,48510-06A60,Front Shock Absorber,true,15151,5
+4T1B11HK3KU123456,Toyota,Camry XV70,2019,2.5L A25A-FKS,suspension_rear,shock_absorber,48530-06A90,Rear Shock Absorber,true,455,5
+4T1B11HK3KU123456,Toyota,Camry XV70,2019,2.5L A25A-FKS,suspension_rear,hub,42450-06040,Rear Wheel Hub,true,12,5
+4T1B11HK3KU123456,Toyota,Camry XV70,2019,2.5L A25A-FKS,filters,cabin,87139-0E040,Cabin Filter,true,51,5
+4T1B11HK3KU123456,Toyota,Camry XV70,2019,2.5L A25A-FKS,filters,fuel,23300-0T020,Fuel Filter,true,151,55
+4T1B11HK3KU123456,Toyota,Camry XV70,2019,2.5L A25A-FKS,belts,serpentine,90916-02671,Serpentine Belt,true,852,5
+4T1B11HK3KU123456,Toyota,Camry XV70,2019,2.5L A25A-FKS,ignition,spark_plug,90919-01253,Spark Plug,true,5,5
+WBAJA7C57JG123456,BMW,5-Series G30,2018,2.0L B48B20A,engine,lubrication,11427640862,Oil Filter,true,8888,5
+WBAJA7C57JG123456,BMW,5-Series G30,2018,2.0L B48B20A,engine,intake,13718601683,Air Filter,true,52,5
+WBAJA7C57JG123456,BMW,5-Series G30,2018,2.0L B48B20A,engine,fuel_system,13518631642,High Pressure Fuel Pump,true,555458,5
+WBAJA7C57JG123456,BMW,5-Series G30,2018,2.0L B48B20A,engine,fuel_system,13538616079,Fuel Injector,true,484,5
+WBAJA7C57JG123456,BMW,5-Series G30,2018,2.0L B48B20A,engine,sensors,13628637820,Oxygen Sensor,true,84,5
+WBAJA7C57JG123456,BMW,5-Series G30,2018,2.0L B48B20A,engine,sensors,12141744461,Crankshaft Position Sensor,true,84458,5
+WBAJA7C57JG123456,BMW,5-Series G30,2018,2.0L B48B20A,cooling,radiator,17118672104,Radiator,true,852,55
+WBAJA7C57JG123456,BMW,5-Series G30,2018,2.0L B48B20A,cooling,thermostat,11538638015,Thermostat,true,565,55
+WBAJA7C57JG123456,BMW,5-Series G30,2018,2.0L B48B20A,cooling,hoses,17128625450,Coolant Hose,true,6654,5
+WBAJA7C57JG123456,BMW,5-Series G30,2018,2.0L B48B20A,brakes_front,pads,34116865660,Front Brake Pads,true,2596,5
+WBAJA7C57JG123456,BMW,5-Series G30,2018,2.0L B48B20A,brakes_front,discs,34116886478,Front Brake Disc,true,6565,5
+WBAJA7C57JG123456,BMW,5-Series G30,2018,2.0L B48B20A,brakes_rear,pads,34216887568,Rear Brake Pads,true,65,5
+WBAJA7C57JG123456,BMW,5-Series G30,2018,2.0L B48B20A,brakes_rear,discs,34216864052,Rear Brake Disc,true,6566,5
+WBAJA7C57JG123456,BMW,5-Series G30,2018,2.0L B48B20A,suspension_front,control_arm,31126852991,Front Control Arm,true,5655,5
+WBAJA7C57JG123456,BMW,5-Series G30,2018,2.0L B48B20A,suspension_front,shock_absorber,31316870805,Front Shock Absorber,true,659566,5
+WBAJA7C57JG123456,BMW,5-Series G30,2018,2.0L B48B20A,suspension_rear,shock_absorber,33526875663,Rear Shock Absorber,true,65566,5
+WBAJA7C57JG123456,BMW,5-Series G30,2018,2.0L B48B20A,suspension_rear,hub,33416853497,Rear Wheel Hub,true,656565,5
+WBAJA7C57JG123456,BMW,5-Series G30,2018,2.0L B48B20A,filters,cabin,64119237555,Cabin Filter,true,656595,4
+WBAJA7C57JG123456,BMW,5-Series G30,2018,2.0L B48B20A,filters,fuel,16117290873,Fuel Filter,true,5655,3
+WBAJA7C57JG123456,BMW,5-Series G30,2018,2.0L B48B20A,belts,serpentine,11288604266,Serpentine Belt,true,9565,2
+WBAJA7C57JG123456,BMW,5-Series G30,2018,2.0L B48B20A,ignition,spark_plug,12120039634,Spark Plug,true,556,1

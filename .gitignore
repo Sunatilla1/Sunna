@@ -1,0 +1,36 @@
+# Environment
+.env
+nano.env
+pplx*.txt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Databases
+*.db
+*.sqlite3
+
+# Logs
+*.log
+
+# Virtual environments
+venv/
+.venv/
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Local backups and large binaries
+*.bak
+*.backup
+*.backup-*
+*.deb
+.pytest_cache/

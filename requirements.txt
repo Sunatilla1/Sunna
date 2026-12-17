@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic[email]
+python-dotenv
+requests
+
+python-jose
+passlib[bcrypt]
+
+pytest
+pytest-asyncio
+httpx
+requests
+anthropic
+perplexityai
